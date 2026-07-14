@@ -53,7 +53,7 @@ export function RiasecBars({ percent }: { percent: Record<RiasecCode, number> })
         <YAxis domain={[0, 100]} tick={{ fontSize: 11 }} axisLine={false} tickLine={false} width={30} />
         <Tooltip
           cursor={{ fill: "#FBF7EC" }}
-          formatter={(v: number) => [`${v}%`, ""]}
+          formatter={(v) => [`${v}%`, ""]}
           labelFormatter={(code) => tx(RIASEC_TYPES[code as RiasecCode].name)}
           contentStyle={{ borderRadius: 12, border: "1px solid #F3ECD9", fontSize: 13 }}
         />
