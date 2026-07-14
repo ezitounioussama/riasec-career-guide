@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+:root {
+  --bg: #ffffff;
+  --ink: #16273d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Gold gradient text — used on dark navy surfaces */
+.gold-text {
+  background: linear-gradient(135deg, #ead79d 0%, #ddb448 45%, #b8912f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  @apply rounded-xl2 bg-white shadow-card border border-triqi-cream-200;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-triqi-navy
+    bg-gold-flow shadow-gold transition-transform duration-200 hover:scale-[1.03] active:scale-95;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold
+    text-triqi-navy-700 border border-triqi-navy-700/25 bg-white transition-colors hover:bg-triqi-cream;
+}
+
+.btn-on-dark {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold
+    text-triqi-gold-pale border border-triqi-gold/40 bg-white/5 transition-colors hover:bg-white/10;
+}
+
+/* Recharts axis text color */
+.recharts-text {
+  fill: #3d5573;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
